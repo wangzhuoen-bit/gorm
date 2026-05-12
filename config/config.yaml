@@ -1,0 +1,25 @@
+server:
+  port: 8080
+  mode: debug # debug, release, test
+
+database:
+  driver: mysql
+  host: localhost
+  port: 3306
+  username: root
+  password: 12345678
+  database: gorm_demo
+  charset: utf8mb4
+  parse_time: true
+  loc: Local
+  max_idle_conns: 10
+  max_open_conns: 100
+  conn_max_lifetime: 3600 # seconds
+
+log:
+  level: debug # debug, info, warn, error
+  filename: logs/app.log
+  max_size: 100 # MB
+  max_age: 30 # days
+  max_backups: 3
+  compress: true

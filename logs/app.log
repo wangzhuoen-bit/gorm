@@ -1,0 +1,4 @@
+{"level":"info","time":"2026-05-12T17:09:40.549+0800","caller":"gorm/main.go:32","msg":"Starting application..."}
+{"level":"info","time":"2026-05-12T17:09:40.557+0800","caller":"database/database.go:49","msg":"Database connected successfully"}
+{"level":"info","time":"2026-05-12T17:09:40.619+0800","caller":"gorm/main.go:51","msg":"Database migration completed"}
+{"level":"info","time":"2026-05-12T17:09:40.620+0800","caller":"gorm/main.go:64","msg":"Server started on :8080"}
