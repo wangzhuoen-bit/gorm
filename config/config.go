@@ -76,8 +76,8 @@ func LoadConfigOrDefault() *Config {
 		log.Printf("Warning: failed to load config, using default: %v", err)
 		return &Config{
 			Server: ServerConfig{
-				Port: "8080",
 				Mode: "debug",
+				Port: "8080",
 			},
 			Database: DatabaseConfig{
 				Driver:          "mysql",
